@@ -1,0 +1,115 @@
+{
+  "title": "Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries",
+  "creators": [
+    {
+      "name": "Yu, Yugui",
+      "affiliation": "YYG Strategy Lab",
+      "orcid": "0009-0001-7217-4179"
+    }
+  ],
+  "description": "Scores of large models on emotional intelligence point to opposite conclusions: some benchmarks suggest that emotional intelligence nearly coincides with general intelligence, others that models fall far short of humans. This paper extends the conceptual tools of the human-referential fitting theory of artificial general intelligence (AGI) to this term and asks where the standard by which a test is scored (the scoring key, in what follows) comes from. (1) Definition: under the name “emotional intelligence” there are two constructs, that is, two objects of measurement; only the ability construct qualifies as a capacity concept, and psychometrically it correlates with general intelligence. Emotional intelligence as an ability, functional emotional states, and felt experience are three objects, and the benchmarks examined here measure only the first. (2) Clarification: the scoring keys of ability tests come from three sources, norms, experts, and theory, which yield four kinds of scoring key, all of them on the human side. These tests use the format of ability tests while their keys are derived from a sample, so they have the character of both the capacity concept and the sample concept; for a system fitted to a corpus from the population the key comes from, agreeing with the norm is the direct product of fitting. The scoring keys of large-model benchmarks likewise never leave human judgment. The conclusions “surpasses humans” and “falls short of humans” flip with the scoring key, the items, and the human sample, and in open-ended evaluation the scalable preference signal leans toward endorsement. (3) Criteria: the paper proposes on this basis a reading that awaits testing: for a large model fitted to a corpus from the same population as the scoring key, a high score on an emotional intelligence benchmark is, first of all, a fitting reading, which says that the model is close to that population and does not independently establish ability; evidence of ability must come from transfer beyond the key, and three predictions can be tested. (4) Distinctions and position: emotional intelligence is contained in social intelligence but differs in the structure of its criteria, and neither it nor felt experience entails the other; none of the three frequently cited AGI capability frameworks accommodates emotional intelligence as a construct in its own right, and each only disperses it, renames it, or mentions it in passing. Eight falsification clauses, three questions for new benchmarks, and three open empirical questions close the paper.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "v1.0.0",
+  "language": "eng",
+  "keywords": [
+    "emotional intelligence",
+    "EQ",
+    "scoring key",
+    "consensus scoring",
+    "norms",
+    "ability tests",
+    "MSCEIT",
+    "construct validity",
+    "capacity concept",
+    "sample concept",
+    "reference frame",
+    "fitting reading",
+    "LLM benchmarks",
+    "EmoBench",
+    "EQ-Bench",
+    "preference signal",
+    "sycophancy",
+    "open domain",
+    "artificial general intelligence",
+    "AGI",
+    "falsification clauses",
+    "human-referential fitting theory",
+    "情感智能",
+    "计分依据",
+    "常模",
+    "构造效度",
+    "能力概念",
+    "参照系",
+    "拟合读数",
+    "通用人工智能",
+    "人本拟合论"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yuyuguilab/emotional-intelligence",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23391808",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23969047",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24096361",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24744012",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.25000897",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://yuyuguilab.github.io/",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "additional_descriptions": [
+    {
+      "description": "Manuscript in English and Chinese editions (paper.pdf / paper_zh.pdf), licensed CC BY 4.0; the two editions are parallel translations with a shared bibliography of 104 entries numbered by first citation. Author contact: they4897@gmail.com. The paper is part of the human-referential fitting theory program (concept DOI 10.5281/zenodo.23391808) and is the tenth paper of the series. Table 2 lists nine large-model benchmarks with the source of each scoring key and its human comparison; three predictions are stated in Section 4.2, eight falsification clauses and three questions for new benchmarks in Section 6. Companion papers are cited with their concept DOIs. English-language sources are quoted in the original; quotations in the Chinese edition are translated by the author.",
+      "type": {
+        "id": "notes"
+      }
+    },
+    {
+      "description": "大模型的情感智能分数指向相反的结论：有的基准说情感智能与通用智能几乎重合，有的说模型远不及人类。本文把 AGI 人本拟合论的概念工具延伸到这一术语上，追问测验据以判分的标准（下称计分依据）从哪里来。（1）定义：“情感智能”一名之下有两个构念，即两个测量对象，只有能力型称得上能力概念，它在心理测量上与一般智力相关；能力、功能性情绪状态与感受是三个对象，本文考察的基准只测第一个。（2）澄清：能力型测验的计分依据取自常模、专家与理论三种来源，构成四种计分依据，全部在人类一侧。这类测验的题型是能力测验的，计分依据却从样本导出，因而兼有能力概念与样本概念的性质；对一个拟合了同来源人群语料的系统，与常模一致正是拟合的直接产物。大模型基准的计分依据同样没有离开人类判断，“超过人类”与“不及人类”两类结论随计分依据、题目与人类样本翻转，开放式评估中可规模化的偏好信号偏向认可。（3）判据：本文据此提出一个待检验的读法：对拟合了与计分依据同来源人群语料的大模型，高分首先是一个拟合读数，说明它接近该人群，不能独立地证明能力；能力的证据须来自计分依据之外的迁移，三条预测可以被检验。（4）区别与位置：情感智能与社会智能有包含关系而判据结构不同，与感受互不蕴含；三份常被引用的 AGI 能力框架都没有以独立命名的构念容纳情感智能，只把它拆散、改名或附带提到。文末给出八条证伪条款、面向新基准的三问与三项开放实证问题。",
+      "type": {
+        "id": "abstract"
+      },
+      "lang": {
+        "id": "zho"
+      }
+    }
+  ],
+  "additional_titles": [
+    {
+      "title": "情感智能：定义、澄清、判据与边界",
+      "lang": {
+        "id": "zho"
+      },
+      "type": {
+        "id": "translated-title"
+      }
+    }
+  ]
+}
