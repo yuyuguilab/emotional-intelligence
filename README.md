@@ -1,5 +1,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366040.svg)](https://doi.org/10.5281/zenodo.25366040)
+
 # Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries
 
 **Yugui Yu** (YYG Strategy Lab)
@@ -28,7 +30,19 @@ Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads 
 
 ## Cite
 
-To be added with the Zenodo concept DOI upon publication.
+Yugui Yu. *Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25366040](https://doi.org/10.5281/zenodo.25366040) (concept DOI; resolves to the latest version)
+
+```bibtex
+@article{yu2026emotional,
+  author  = {Yugui Yu},
+  title   = {Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries},
+  journal = {Zenodo},
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25366040},
+  url     = {https://doi.org/10.5281/zenodo.25366040}
+}
+```
 
 ## License
 

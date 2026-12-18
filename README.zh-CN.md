@@ -1,5 +1,7 @@
 [English](README.md) | **简体中文**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366040.svg)](https://doi.org/10.5281/zenodo.25366040)
+
 # 情感智能：定义、澄清、判据与边界
 
 **余玉桂**（余玉桂战略研究室）
@@ -28,7 +30,19 @@ tectonic paper.tex      # 英文版
 
 ## 引用
 
-待 Zenodo concept DOI 生成后补入。
+余玉桂. *Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25366040](https://doi.org/10.5281/zenodo.25366040)（concept DOI，解析到最新版本）
+
+```bibtex
+@article{yu2026emotional,
+  author  = {Yugui Yu},
+  title   = {Emotional Intelligence: Definition, Clarification, Criteria, and Boundaries},
+  journal = {Zenodo},
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25366040},
+  url     = {https://doi.org/10.5281/zenodo.25366040}
+}
+```
 
 ## 许可
 
